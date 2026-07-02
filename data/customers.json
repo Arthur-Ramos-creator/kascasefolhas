@@ -1,0 +1,9 @@
+[
+  {
+    "id": "14aec6fe-e672-4ddc-8515-18fcbe000456",
+    "name": "Teste Usuario",
+    "email": "teste.usuario@example.com",
+    "passwordHash": "ccdfa943006af2b95f5c5a1bc1562803:5c8beb05c967d64cc3fb703b49131d26651c0f3e9885026d8fa486fda785105636755b2f47a2688cabe7019fcd8a0e71496e7e47f37f0e93fc37645b2ebc87bd",
+    "createdAt": "2026-07-02T01:50:49.010Z"
+  }
+]

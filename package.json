@@ -1,0 +1,9 @@
+{
+  "name": "site-lojistico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site logistico estatico com cadastro/login simples em localStorage",
+  "scripts": {
+    "start": "echo Projeto estatico pronto para GitHub Pages."
+  }
+}

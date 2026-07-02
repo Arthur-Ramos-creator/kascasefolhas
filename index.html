@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site Logistico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="Logo_Empresa.png" />
+    <link rel="apple-touch-icon" href="Logo_Empresa.png" />
+    <link rel="stylesheet" href="styles.css?v=11" />
+  </head>
+  <body>
+    <header class="top-header">
+      <div class="header-account-actions">
+        <button type="button" class="header-admin" id="openAdminButton" hidden>Admin</button>
+        <button type="button" class="header-login" id="openAccountButton">Login</button>
+      </div>
+      <div class="header-logo-bubble" aria-hidden="true"></div>
+      <p class="header-organic-label">TEMPEROS 100% ORGANICOS!</p>
+      <img
+        src="Logo_Empresa.png"
+        alt="Logo da empresa"
+        class="header-logo"
+        aria-hidden="true"
+      />
+      <a
+        class="header-whatsapp"
+        href="https://wa.me/5528999358116"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Fale conosco no WhatsApp"
+      >
+        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M19.11 17.71c-.23-.12-1.37-.68-1.58-.76-.21-.08-.36-.12-.51.12-.15.23-.58.76-.71.91-.13.15-.26.17-.49.06-.23-.12-.98-.36-1.86-1.16-.68-.61-1.14-1.37-1.27-1.6-.13-.23-.01-.35.1-.47.1-.1.23-.26.35-.39.12-.13.15-.23.23-.38.08-.15.04-.29-.02-.41-.06-.12-.51-1.25-.7-1.71-.18-.44-.37-.38-.51-.39l-.43-.01c-.15 0-.39.06-.6.29-.21.23-.79.77-.79 1.88 0 1.11.81 2.18.92 2.33.12.15 1.58 2.42 3.84 3.39.54.23.96.37 1.29.47.54.17 1.04.14 1.43.09.44-.07 1.37-.56 1.56-1.11.19-.55.19-1.02.13-1.11-.05-.1-.21-.17-.44-.29z"
+            fill="currentColor"
+          />
+          <path
+            d="M16 4C9.37 4 4 9.06 4 15.29c0 2.23.69 4.4 1.99 6.22L4.6 28l6.7-1.65c1.72.91 3.67 1.39 5.67 1.39 6.63 0 12-5.06 12-11.29C29 9.06 23.63 4 16 4zm0 20.84c-1.78 0-3.53-.46-5.06-1.32l-.36-.2-3.98.98.98-3.71-.23-.37a9.63 9.63 0 0 1-1.48-5.13C6.87 10.46 11.08 6.9 16 6.9s9.13 3.56 9.13 8.39S20.92 24.84 16 24.84z"
+            fill="currentColor"
+          />
+        </svg>
+        <span>FALE CONOSCO:</span>
+      </a>
+    </header>
+
+    <div class="side-column side-column-left" aria-hidden="true"></div>
+    <div class="side-column side-column-right" aria-hidden="true"></div>
+
+    <main class="content">
+      <div class="logo-wrap">
+        <img src="Logo_Empresa.png" alt="Logo da empresa" class="company-logo" />
+      </div>
+      <section class="hero-layout" aria-label="Apresentacao dos temperos">
+        <div class="hero-copy">
+          <h1>O sabor puro da natureza em cada receita.</h1>
+          <p class="description">
+            Temperos produzidos com materias-primas cuidadosamente selecionadas,
+            sem adicao de sal, conservantes ou ingredientes artificiais. Mais
+            sabor, mais saude e qualidade para sua cozinha.
+          </p>
+        </div>
+
+        <aside class="catalog" aria-label="Catalogo de temperos">
+          <div class="catalog-frame">
+            <div class="catalog-slide is-active">
+              <img src="A%c3%a7afr%c3%a3o.png" alt="Açafrão 100g" />
+              <p>Açafrão 100g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="Chimichurri.png" alt="Chimichurri 40g" />
+              <p>Chimichurri 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="Fit_Frango.png" alt="Fit Frango 40g" />
+              <p>Fit Frango 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="Lemon_Pepper.png" alt="Lemon Pepper 40g" />
+              <p>Lemon Pepper 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="P%c3%a1prica_Defumada.png" alt="Páprica Defumada 40g" />
+              <p>Páprica Defumada 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="P%c3%a1prica_Doce.png" alt="Páprica Doce 40g" />
+              <p>Páprica Doce 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="P%c3%a1prica_Picante.png" alt="Páprica Picante 40g" />
+              <p>Páprica Picante 40g</p>
+            </div>
+            <div class="catalog-slide">
+              <img src="Tempero_Feij%c3%a3o.png" alt="Tempero Feijão 40g" />
+              <p>Tempero Feijão 40g</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="store-section" aria-labelledby="stock-title">
+        <div class="store-heading">
+          <p class="tag">Estoque disponível</p>
+          <h2 id="stock-title">Catálogo para compra</h2>
+          <p class="store-description">
+            Todos os temperos por R$ 2,99. Adicione ao carrinho e finalize no WhatsApp.
+          </p>
+        </div>
+
+        <div class="store-layout">
+          <div class="catalog-grid" id="productCatalog" aria-live="polite"></div>
+
+          <aside class="cart-panel" aria-label="Carrinho de compras">
+            <div class="cart-panel__header">
+              <div>
+                <p class="cart-kicker">Carrinho</p>
+                <h3>Seu pedido</h3>
+              </div>
+              <span class="cart-count" id="cartCount">0 itens</span>
+            </div>
+
+            <div class="cart-empty" id="cartEmpty">Seu carrinho está vazio.</div>
+            <ul class="cart-items" id="cartItems"></ul>
+
+            <div class="cart-summary">
+              <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+              </div>
+              <button class="checkout-button" id="checkoutButton" type="button">
+                Finalizar compra
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="checkout-modal" id="checkoutModal" hidden>
+      <div class="checkout-modal__backdrop" data-close-checkout></div>
+      <div class="checkout-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+        <div class="checkout-modal__header">
+          <h3 id="checkoutTitle">Finalizar compra</h3>
+          <button type="button" class="checkout-modal__close" data-close-checkout aria-label="Fechar">×</button>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+          <label>
+            Nome
+            <input id="customerName" name="name" type="text" required />
+          </label>
+
+          <label>
+            Telefone de contato
+            <input id="customerPhone" name="phone" type="tel" required />
+          </label>
+
+          <label>
+            CPF
+            <input id="customerCpf" name="cpf" type="text" required />
+          </label>
+
+          <label>
+            CEP (para validar endereço)
+            <input id="customerCep" name="cep" type="text" inputmode="numeric" pattern="\d{5}-?\d{3}" required />
+          </label>
+
+          <label>
+            Endereço para entrega
+            <textarea id="customerAddress" name="address" rows="3" required></textarea>
+          </label>
+
+          <div class="checkout-form__row">
+            <label>
+              Número da casa
+              <input id="customerHouseNumber" name="houseNumber" type="text" inputmode="numeric" pattern="\d+" required />
+            </label>
+
+            <label>
+              Complemento / região
+              <input id="customerAddressComplement" name="addressComplement" type="text" placeholder="Ex.: Próximo à praça" required />
+            </label>
+          </div>
+
+          <label class="checkout-form__inline">
+            <span>Casa sem número</span>
+            <input id="customerNoNumber" name="noNumber" type="checkbox" />
+          </label>
+
+          <label>
+            Forma de pagamento
+            <select id="customerPayment" name="payment" required>
+              <option value="">Selecione</option>
+              <option value="Pix">Pix</option>
+              <option value="Cartão de crédito">Cartão de crédito</option>
+              <option value="Cartão de débito">Cartão de débito</option>
+              <option value="Dinheiro">Dinheiro</option>
+            </select>
+          </label>
+
+          <button class="checkout-form__submit" type="submit">Enviar pedido no WhatsApp</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="account-modal" id="accountModal" hidden>
+      <div class="account-modal__backdrop" data-close-account></div>
+      <div class="account-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+        <div class="account-modal__header">
+          <h3 id="accountTitle">Login / Cadastro</h3>
+          <div class="account-modal__header-actions">
+            <button type="button" class="account-logout" id="accountLogoutButton" hidden>Sair</button>
+            <button type="button" class="account-modal__close" data-close-account aria-label="Fechar">×</button>
+          </div>
+        </div>
+
+        <form id="accountForm" class="account-form">
+          <div class="account-mode-switch" role="tablist" aria-label="Modo da conta">
+            <button type="button" class="account-mode-button is-active" data-account-mode="login">Entrar</button>
+            <button type="button" class="account-mode-button" data-account-mode="register">Cadastrar</button>
+          </div>
+
+          <p class="account-hint" id="accountHint">Entre com nome ou email e senha.</p>
+
+          <label class="account-login-field">
+            Nome ou email
+            <input id="accountIdentifier" name="accountIdentifier" type="text" required />
+          </label>
+
+          <label class="account-register-field">
+            Nome completo
+            <input id="accountName" name="accountName" type="text" required />
+          </label>
+
+          <label class="account-register-field">
+            Email
+            <input id="accountEmail" name="accountEmail" type="email" required />
+          </label>
+
+          <label>
+            Senha
+            <input id="accountPassword" name="accountPassword" type="password" minlength="8" required />
+          </label>
+
+          <p class="account-feedback" id="accountFeedback" aria-live="polite"></p>
+
+          <button class="account-form__submit" id="accountSubmit" type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="admin-modal" id="adminModal" hidden>
+      <div class="admin-modal__backdrop" data-close-admin></div>
+      <div class="admin-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+        <div class="admin-modal__header">
+          <h3 id="adminTitle">Aba Admin</h3>
+          <button type="button" class="admin-modal__close" data-close-admin aria-label="Fechar">×</button>
+        </div>
+
+        <p class="admin-modal__hint">Clientes cadastrados no sistema</p>
+        <label class="admin-search" for="adminSearchInput">
+          Buscar cliente
+          <input id="adminSearchInput" type="text" placeholder="Digite nome ou email" />
+        </label>
+        <p class="admin-modal__feedback" id="adminFeedback" aria-live="polite"></p>
+        <div class="admin-list" id="adminCustomerList"></div>
+      </div>
+    </div>
+
+    <div class="profile-modal" id="profileModal" hidden>
+      <div class="profile-modal__backdrop" data-close-profile></div>
+      <div class="profile-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+        <div class="profile-modal__header">
+          <h3 id="profileTitle">Seu Perfil</h3>
+          <button type="button" class="profile-modal__close" data-close-profile aria-label="Fechar">×</button>
+        </div>
+
+        <p class="profile-modal__name" id="profileName">Olá!</p>
+        <p class="profile-modal__hint">Histórico de pedidos</p>
+        <div class="profile-history" id="profileHistoryList"></div>
+
+        <button type="button" class="profile-logout" id="profileLogoutButton">Sair da conta</button>
+      </div>
+    </div>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/5528999358116"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Fale conosco no WhatsApp"
+    >
+      <span class="floating-whatsapp__text">Fale conosco!</span>
+      <span class="floating-whatsapp__icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" focusable="false">
+          <path
+            d="M19.11 17.71c-.23-.12-1.37-.68-1.58-.76-.21-.08-.36-.12-.51.12-.15.23-.58.76-.71.91-.13.15-.26.17-.49.06-.23-.12-.98-.36-1.86-1.16-.68-.61-1.14-1.37-1.27-1.6-.13-.23-.01-.35.1-.47.1-.1.23-.26.35-.39.12-.13.15-.23.23-.38.08-.15.04-.29-.02-.41-.06-.12-.51-1.25-.7-1.71-.18-.44-.37-.38-.51-.39l-.43-.01c-.15 0-.39.06-.6.29-.21.23-.79.77-.79 1.88 0 1.11.81 2.18.92 2.33.12.15 1.58 2.42 3.84 3.39.54.23.96.37 1.29.47.54.17 1.04.14 1.43.09.44-.07 1.37-.56 1.56-1.11.19-.55.19-1.02.13-1.11-.05-.1-.21-.17-.44-.29z"
+            fill="currentColor"
+          />
+          <path
+            d="M16 4C9.37 4 4 9.06 4 15.29c0 2.23.69 4.4 1.99 6.22L4.6 28l6.7-1.65c1.72.91 3.67 1.39 5.67 1.39 6.63 0 12-5.06 12-11.29C29 9.06 23.63 4 16 4zm0 20.84c-1.78 0-3.53-.46-5.06-1.32l-.36-.2-3.98.98.98-3.71-.23-.37a9.63 9.63 0 0 1-1.48-5.13C6.87 10.46 11.08 6.9 16 6.9s9.13 3.56 9.13 8.39S20.92 24.84 16 24.84z"
+            fill="currentColor"
+          />
+        </svg>
+      </span>
+    </a>
+
+    <a
+      class="floating-instagram"
+      href="https://www.instagram.com/kascasefolhas/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Siga no Instagram"
+    >
+      <span class="floating-instagram__text">Siga no Instagram!</span>
+      <span class="floating-instagram__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <path
+            fill="currentColor"
+            d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"
+          />
+          <path
+            fill="currentColor"
+            d="M12 7.25A4.75 4.75 0 1 1 7.25 12 4.76 4.76 0 0 1 12 7.25zm0 1.8A2.95 2.95 0 1 0 14.95 12 2.95 2.95 0 0 0 12 9.05z"
+          />
+          <circle cx="17.05" cy="6.95" r="1.15" fill="currentColor" />
+        </svg>
+      </span>
+    </a>
+
+    <script>
+      (function () {
+        var body = document.body;
+        var threshold = 90;
+        var slides = Array.prototype.slice.call(document.querySelectorAll(".catalog-slide"));
+        var currentIndex = 0;
+        var intervalId = null;
+        var productCatalog = document.getElementById("productCatalog");
+        var cartItems = document.getElementById("cartItems");
+        var cartEmpty = document.getElementById("cartEmpty");
+        var cartCount = document.getElementById("cartCount");
+        var cartTotal = document.getElementById("cartTotal");
+        var checkoutButton = document.getElementById("checkoutButton");
+        var openAccountButton = document.getElementById("openAccountButton");
+        var openAdminButton = document.getElementById("openAdminButton");
+        var checkoutModal = document.getElementById("checkoutModal");
+        var checkoutForm = document.getElementById("checkoutForm");
+        var modalCloseButtons = Array.prototype.slice.call(document.querySelectorAll("[data-close-checkout]"));
+        var accountModal = document.getElementById("accountModal");
+        var accountForm = document.getElementById("accountForm");
+        var accountCloseButtons = Array.prototype.slice.call(document.querySelectorAll("[data-close-account]"));
+        var profileModal = document.getElementById("profileModal");
+        var profileCloseButtons = Array.prototype.slice.call(document.querySelectorAll("[data-close-profile]"));
+        var profileName = document.getElementById("profileName");
+        var profileHistoryList = document.getElementById("profileHistoryList");
+        var profileLogoutButton = document.getElementById("profileLogoutButton");
+        var adminModal = document.getElementById("adminModal");
+        var adminCloseButtons = Array.prototype.slice.call(document.querySelectorAll("[data-close-admin]"));
+        var adminFeedback = document.getElementById("adminFeedback");
+        var adminSearchInput = document.getElementById("adminSearchInput");
+        var adminCustomerList = document.getElementById("adminCustomerList");
+        var accountModeButtons = Array.prototype.slice.call(document.querySelectorAll("[data-account-mode]"));
+        var accountRegisterFields = Array.prototype.slice.call(document.querySelectorAll(".account-register-field"));
+        var accountLoginFields = Array.prototype.slice.call(document.querySelectorAll(".account-login-field"));
+        var accountHint = document.getElementById("accountHint");
+        var accountFeedback = document.getElementById("accountFeedback");
+        var accountSubmit = document.getElementById("accountSubmit");
+        var accountLogoutButton = document.getElementById("accountLogoutButton");
+        var accountIdentifierInput = document.getElementById("accountIdentifier");
+        var accountNameInput = document.getElementById("accountName");
+        var accountEmailInput = document.getElementById("accountEmail");
+        var accountPasswordInput = document.getElementById("accountPassword");
+        var customerNameInput = document.getElementById("customerName");
+        var customerPhoneInput = document.getElementById("customerPhone");
+        var customerCpfInput = document.getElementById("customerCpf");
+        var customerCepInput = document.getElementById("customerCep");
+        var customerAddressInput = document.getElementById("customerAddress");
+        var customerHouseNumberInput = document.getElementById("customerHouseNumber");
+        var customerAddressComplementInput = document.getElementById("customerAddressComplement");
+        var customerNoNumberInput = document.getElementById("customerNoNumber");
+        var customerPaymentInput = document.getElementById("customerPayment");
+        var whatsappLink = "https://wa.me/5528999358116";
+        var cartStorageKey = "site-lojistico-cart";
+        var profileStorageKey = "site-lojistico-profile";
+        var adminStorageKey = "site-lojistico-admin";
+        var customersStorageKey = "site-lojistico-customers";
+        var ordersStorageKey = "site-lojistico-orders";
+        var adminLoginName = "KES1975";
+        var adminLoginPassword = "Kascas1975@";
+        var products = [
+          { id: "acafrao", name: "Açafrão 100g", image: "Açafrão.png", price: 2.99 },
+          { id: "chimichurri", name: "Chimichurri 40g", image: "Chimichurri.png", price: 2.99 },
+          { id: "fit-frango", name: "Fit Frango 40g", image: "Fit_Frango.png", price: 2.99 },
+          { id: "lemon-pepper", name: "Lemon Pepper 40g", image: "Lemon_Pepper.png", price: 2.99 },
+          { id: "paprica-defumada", name: "Páprica Defumada 40g", image: "Páprica_Defumada.png", price: 2.99 },
+          { id: "paprica-doce", name: "Páprica Doce 40g", image: "Páprica_Doce.png", price: 2.99 },
+          { id: "paprica-picante", name: "Páprica Picante 40g", image: "Páprica_Picante.png", price: 2.99 },
+          { id: "tempero-feijao", name: "Tempero Feijão 40g", image: "Tempero_Feijão.png", price: 2.99 }
+        ];
+        var cart = loadCart();
+        var profile = loadProfile();
+        var adminSession = loadAdminSession();
+        var customers = loadCustomers();
+        var orders = loadOrders();
+        var adminCustomers = [];
+        var accountMode = "login";
+
+        function toggleLogoState() {
+          if (window.scrollY > threshold) {
+            body.classList.add("scrolled");
+          } else {
+            body.classList.remove("scrolled");
+          }
+        }
+
+        function showSlide(nextIndex) {
+          slides[currentIndex].classList.remove("is-active");
+          slides[currentIndex].classList.add("is-leaving");
+
+          currentIndex = nextIndex;
+
+          slides[currentIndex].classList.add("is-active");
+          slides[currentIndex].classList.remove("is-leaving");
+        }
+
+        function startCarousel() {
+          if (!slides.length) {
+            return;
+          }
+
+          intervalId = window.setInterval(function () {
+            var nextIndex = (currentIndex + 1) % slides.length;
+            showSlide(nextIndex);
+          }, 2600);
+        }
+
+        function loadCart() {
+          try {
+            return JSON.parse(window.localStorage.getItem(cartStorageKey) || "{}");
+          } catch (error) {
+            return {};
+          }
+        }
+
+        function saveCart() {
+          window.localStorage.setItem(cartStorageKey, JSON.stringify(cart));
+        }
+
+        function loadProfile() {
+          try {
+            return JSON.parse(window.localStorage.getItem(profileStorageKey) || "{}");
+          } catch (error) {
+            return {};
+          }
+        }
+
+        function saveProfile(data) {
+          profile = data;
+          window.localStorage.setItem(profileStorageKey, JSON.stringify(profile));
+        }
+
+        function loadAdminSession() {
+          try {
+            return JSON.parse(window.localStorage.getItem(adminStorageKey) || "{}");
+          } catch (error) {
+            return {};
+          }
+        }
+
+        function saveAdminSession(data) {
+          adminSession = data;
+          window.localStorage.setItem(adminStorageKey, JSON.stringify(adminSession));
+        }
+
+        function clearAdminSession() {
+          adminSession = {};
+          window.localStorage.removeItem(adminStorageKey);
+        }
+
+        function loadCustomers() {
+          try {
+            var parsed = JSON.parse(window.localStorage.getItem(customersStorageKey) || "[]");
+            return Array.isArray(parsed) ? parsed : [];
+          } catch (error) {
+            return [];
+          }
+        }
+
+        function saveCustomers(data) {
+          customers = data;
+          window.localStorage.setItem(customersStorageKey, JSON.stringify(customers));
+        }
+
+        function loadOrders() {
+          try {
+            var parsed = JSON.parse(window.localStorage.getItem(ordersStorageKey) || "[]");
+            return Array.isArray(parsed) ? parsed : [];
+          } catch (error) {
+            return [];
+          }
+        }
+
+        function saveOrders(data) {
+          orders = data;
+          window.localStorage.setItem(ordersStorageKey, JSON.stringify(orders));
+        }
+
+        function normalizeText(value) {
+          return String(value || "").trim().toLowerCase();
+        }
+
+        function isValidEmail(value) {
+          return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i.test(String(value || "").trim());
+        }
+
+        function isStrongPassword(value) {
+          var password = String(value || "");
+          if (password.length < 8) {
+            return false;
+          }
+
+          return /[A-Z]/.test(password) && /[a-z]/.test(password) && /\d/.test(password);
+        }
+
+        function updateAccountButtonLabel() {
+          if (!openAccountButton) {
+            return;
+          }
+
+          openAccountButton.textContent = profile && profile.name ? "Perfil" : "Login";
+
+          if (accountLogoutButton) {
+            accountLogoutButton.hidden = true;
+          }
+
+          if (openAdminButton) {
+            openAdminButton.hidden = !(adminSession && adminSession.active && adminSession.token);
+          }
+        }
+
+        function prefillCheckoutFromProfile() {
+          if (!profile) {
+            return;
+          }
+
+          if (customerNameInput && profile.name && !customerNameInput.value.trim()) {
+            customerNameInput.value = profile.name;
+          }
+        }
+
+        function prefillAccountForm() {
+          if (accountNameInput) {
+            accountNameInput.value = profile.name || "";
+          }
+
+          if (accountEmailInput) {
+            accountEmailInput.value = profile.email || "";
+          }
+
+          if (accountIdentifierInput) {
+            accountIdentifierInput.value = "";
+          }
+
+          if (accountPasswordInput) {
+            accountPasswordInput.value = "";
+          }
+
+          if (accountFeedback) {
+            accountFeedback.textContent = "";
+          }
+        }
+
+        function setAccountMode(mode) {
+          accountMode = mode;
+
+          accountModeButtons.forEach(function (button) {
+            button.classList.toggle("is-active", button.getAttribute("data-account-mode") === mode);
+          });
+
+          var registerMode = mode === "register";
+
+          accountLoginFields.forEach(function (field) {
+            field.classList.toggle("is-hidden", registerMode);
+          });
+
+          accountRegisterFields.forEach(function (field) {
+            field.classList.toggle("is-hidden", !registerMode);
+          });
+
+          if (accountIdentifierInput) {
+            accountIdentifierInput.required = !registerMode;
+          }
+
+          if (accountNameInput) {
+            accountNameInput.required = registerMode;
+          }
+
+          if (accountEmailInput) {
+            accountEmailInput.required = registerMode;
+          }
+
+          if (accountHint) {
+            accountHint.textContent = registerMode
+              ? "Crie sua conta com nome, email e senha forte (8+ caracteres, maiúscula, minúscula e número)."
+              : "Entre com nome ou email e senha.";
+          }
+
+          if (accountSubmit) {
+            accountSubmit.textContent = registerMode ? "Cadastrar e entrar" : "Entrar";
+          }
+
+          if (accountFeedback) {
+            accountFeedback.textContent = "";
+          }
+        }
+
+        function formatCurrency(value) {
+          return value.toLocaleString("pt-BR", {
+            style: "currency",
+            currency: "BRL"
+          });
+        }
+
+        function getProduct(productId) {
+          return products.find(function (product) {
+            return product.id === productId;
+          });
+        }
+
+        function getCartEntries() {
+          return Object.keys(cart)
+            .filter(function (productId) {
+              return cart[productId] > 0;
+            })
+            .map(function (productId) {
+              return {
+                product: getProduct(productId),
+                quantity: cart[productId]
+              };
+            })
+            .filter(function (entry) {
+              return Boolean(entry.product);
+            });
+        }
+
+        function getCartTotal() {
+          return getCartEntries().reduce(function (sum, entry) {
+            return sum + entry.product.price * entry.quantity;
+          }, 0);
+        }
+
+        function getCartUnits() {
+          return getCartEntries().reduce(function (sum, entry) {
+            return sum + entry.quantity;
+          }, 0);
+        }
+
+        function addToCart(productId) {
+          cart[productId] = (cart[productId] || 0) + 1;
+          saveCart();
+          renderCart();
+        }
+
+        function decreaseFromCart(productId) {
+          if (!cart[productId]) {
+            return;
+          }
+
+          cart[productId] -= 1;
+
+          if (cart[productId] <= 0) {
+            delete cart[productId];
+          }
+
+          saveCart();
+          renderCart();
+        }
+
+        function buildOrderSummary(customer) {
+          var entries = getCartEntries();
+
+          if (!entries.length) {
+            return "";
+          }
+
+          return [
+            "Pedido - Temperos 100% Orgânicos",
+            "",
+            "Nome: " + customer.name,
+            "Telefone: " + customer.phone,
+            "CPF: " + customer.cpf,
+            "CEP: " + customer.cep,
+            "Endereço: " + customer.address,
+            "Número: " + customer.houseNumber,
+            "Complemento / região: " + customer.addressComplement,
+            "Pagamento: " + customer.payment,
+            "",
+            entries
+              .map(function (entry) {
+                return entry.quantity + "x " + entry.product.name + " - " + formatCurrency(entry.product.price * entry.quantity);
+              })
+              .join("\n"),
+            "",
+            "Total: " + formatCurrency(getCartTotal())
+          ].join("\n");
+        }
+
+        function renderCatalog() {
+          if (!productCatalog) {
+            return;
+          }
+
+          productCatalog.innerHTML = products
+            .map(function (product) {
+              return [
+                '<article class="product-card">',
+                '  <div class="product-card__image">',
+                '    <img src="' + encodeURI(product.image) + '" alt="' + product.name + '" />',
+                '  </div>',
+                '  <div class="product-card__body">',
+                '    <div class="product-card__top">',
+                '      <strong>' + formatCurrency(product.price) + '</strong>',
+                '    </div>',
+                '    <h3>' + product.name + '</h3>',
+                '    <button type="button" class="product-add" data-add-to-cart="' + product.id + '">Adicionar ao carrinho</button>',
+                '  </div>',
+                '</article>'
+              ].join("");
+            })
+            .join("");
+        }
+
+        function renderCart() {
+          if (!cartItems || !cartEmpty || !cartCount || !cartTotal || !checkoutButton) {
+            return;
+          }
+
+          var entries = getCartEntries();
+          var units = getCartUnits();
+          var total = getCartTotal();
+
+          cartCount.textContent = units + (units === 1 ? " item" : " itens");
+          cartTotal.textContent = formatCurrency(total);
+          cartEmpty.hidden = entries.length > 0;
+          cartItems.hidden = entries.length === 0;
+
+          cartItems.innerHTML = entries
+            .map(function (entry) {
+              return [
+                '<li class="cart-item" data-product-id="' + entry.product.id + '">',
+                '  <img src="' + encodeURI(entry.product.image) + '" alt="' + entry.product.name + '" />',
+                '  <div class="cart-item__info">',
+                '    <h4>' + entry.product.name + '</h4>',
+                '    <span>' + formatCurrency(entry.product.price) + '</span>',
+                '  </div>',
+                '  <div class="cart-item__actions">',
+                '    <button type="button" data-qty-action="decrease" aria-label="Diminuir quantidade">−</button>',
+                '    <strong>' + entry.quantity + '</strong>',
+                '    <button type="button" data-qty-action="increase" aria-label="Aumentar quantidade">+</button>',
+                '  </div>',
+                '  <button type="button" class="cart-item__remove" data-qty-action="remove">Remover</button>',
+                '</li>'
+              ].join("");
+            })
+            .join("");
+
+          checkoutButton.disabled = entries.length === 0;
+        }
+
+        function openCheckoutModal() {
+          if (!checkoutModal) {
+            return;
+          }
+
+          prefillCheckoutFromProfile();
+          checkoutModal.hidden = false;
+          body.classList.add("checkout-open");
+          if (customerNameInput) {
+            customerNameInput.focus();
+          }
+        }
+
+        function openAccountModal() {
+          if (!accountModal) {
+            return;
+          }
+
+          prefillAccountForm();
+          setAccountMode(profile && profile.email ? "login" : "register");
+          accountModal.hidden = false;
+          body.classList.add("checkout-open");
+          if (accountIdentifierInput) {
+            accountIdentifierInput.focus();
+          }
+        }
+
+        function syncHouseNumberState() {
+          if (!customerNoNumberInput || !customerHouseNumberInput) {
+            return;
+          }
+
+          var withoutNumber = customerNoNumberInput.checked;
+          customerHouseNumberInput.disabled = withoutNumber;
+          customerHouseNumberInput.required = !withoutNumber;
+
+          if (withoutNumber) {
+            customerHouseNumberInput.value = "";
+          }
+        }
+
+        function onlyDigits(value) {
+          return String(value || "").replace(/\D/g, "");
+        }
+
+        function formatCep(value) {
+          var digits = onlyDigits(value).slice(0, 8);
+
+          if (digits.length <= 5) {
+            return digits;
+          }
+
+          return digits.slice(0, 5) + "-" + digits.slice(5);
+        }
+
+        function isValidCpf(value) {
+          var cpf = onlyDigits(value);
+
+          if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) {
+            return false;
+          }
+
+          function calcDigit(base, factor) {
+            var total = 0;
+            for (var i = 0; i < base.length; i += 1) {
+              total += Number(base.charAt(i)) * (factor - i);
+            }
+            var digit = (total * 10) % 11;
+            return digit === 10 ? 0 : digit;
+          }
+
+          var first = calcDigit(cpf.slice(0, 9), 10);
+          var second = calcDigit(cpf.slice(0, 10), 11);
+          return first === Number(cpf.charAt(9)) && second === Number(cpf.charAt(10));
+        }
+
+        async function validateCepExists(value) {
+          var digits = onlyDigits(value);
+
+          if (digits.length !== 8) {
+            return { valid: false, message: "Informe um CEP válido com 8 dígitos." };
+          }
+
+          try {
+            var response = await fetch("https://viacep.com.br/ws/" + digits + "/json/");
+
+            if (!response.ok) {
+              return { valid: false, message: "Não foi possível validar o CEP no momento." };
+            }
+
+            var data = await response.json();
+
+            if (data.erro) {
+              return { valid: false, message: "CEP não encontrado." };
+            }
+
+            return { valid: true, cep: formatCep(digits) };
+          } catch (error) {
+            return { valid: false, message: "Não foi possível validar o CEP no momento." };
+          }
+        }
+
+        function closeCheckoutModal() {
+          if (!checkoutModal) {
+            return;
+          }
+
+          checkoutModal.hidden = true;
+
+          if (!accountModal || accountModal.hidden) {
+            body.classList.remove("checkout-open");
+          }
+        }
+
+        function closeAccountModal() {
+          if (!accountModal) {
+            return;
+          }
+
+          accountModal.hidden = true;
+
+          if (!checkoutModal || checkoutModal.hidden) {
+            body.classList.remove("checkout-open");
+          }
+        }
+
+        function closeAdminModal() {
+          if (!adminModal) {
+            return;
+          }
+
+          adminModal.hidden = true;
+
+          if ((!checkoutModal || checkoutModal.hidden) && (!accountModal || accountModal.hidden)) {
+            body.classList.remove("checkout-open");
+          }
+        }
+
+        function closeProfileModal() {
+          if (!profileModal) {
+            return;
+          }
+
+          profileModal.hidden = true;
+
+          if (
+            (!checkoutModal || checkoutModal.hidden) &&
+            (!accountModal || accountModal.hidden) &&
+            (!adminModal || adminModal.hidden)
+          ) {
+            body.classList.remove("checkout-open");
+          }
+        }
+
+        function getProfileOrderHistory() {
+          if (!profile || !profile.email) {
+            return [];
+          }
+
+          var currentUser = normalizeText(profile.email);
+
+          return orders.filter(function (order) {
+            return normalizeText(order.userEmail) === currentUser;
+          });
+        }
+
+        function renderProfileHistory() {
+          if (!profileHistoryList) {
+            return;
+          }
+
+          var history = getProfileOrderHistory();
+
+          if (!history.length) {
+            profileHistoryList.innerHTML = '<p class="profile-history__empty">Você ainda não tem pedidos.</p>';
+            return;
+          }
+
+          profileHistoryList.innerHTML = history
+            .slice()
+            .reverse()
+            .map(function (order) {
+              return [
+                '<article class="profile-order-card">',
+                '  <h4>Pedido de ' + new Date(order.createdAt).toLocaleString("pt-BR") + '</h4>',
+                '  <p>Total: ' + order.total + '</p>',
+                '  <span>' + order.items + '</span>',
+                '</article>'
+              ].join("");
+            })
+            .join("");
+        }
+
+        function openProfileModal() {
+          if (!profileModal) {
+            return;
+          }
+
+          if (!profile || !profile.name) {
+            openAccountModal();
+            return;
+          }
+
+          profileModal.hidden = false;
+          body.classList.add("checkout-open");
+
+          if (profileName) {
+            profileName.textContent = "Olá, " + profile.name + "!";
+          }
+
+          renderProfileHistory();
+        }
+
+        function logoutCurrentUser() {
+          saveProfile({});
+          clearAdminSession();
+          closeAdminModal();
+          closeProfileModal();
+          prefillAccountForm();
+          updateAccountButtonLabel();
+          setAccountMode("login");
+
+          if (accountFeedback) {
+            accountFeedback.textContent = "Você saiu da conta.";
+          }
+        }
+
+        function tryAdminLogin(identifier, password) {
+          var normalizedIdentifier = String(identifier || "").trim().toUpperCase();
+
+          if (normalizedIdentifier !== adminLoginName.toUpperCase()) {
+            return { attempted: false };
+          }
+
+          if (password !== adminLoginPassword) {
+            return {
+              attempted: true,
+              success: false,
+              message: "Credenciais de admin inválidas."
+            };
+          }
+
+          return {
+            attempted: true,
+            success: true,
+            data: {
+              admin: { name: adminLoginName },
+              token: "local-admin"
+            }
+          };
+        }
+
+        function renderAdminCustomers(customers) {
+          if (!adminCustomerList) {
+            return;
+          }
+
+          if (!customers.length) {
+            adminCustomerList.innerHTML = '<p class="admin-list__empty">Nenhum cliente cadastrado ainda.</p>';
+            return;
+          }
+
+          adminCustomerList.innerHTML = customers
+            .map(function (customer) {
+              return [
+                '<article class="admin-customer-card">',
+                '  <h4>' + customer.name + '</h4>',
+                '  <p>' + customer.email + '</p>',
+                '  <span>Cadastrado em: ' + new Date(customer.createdAt).toLocaleString("pt-BR") + '</span>',
+                '</article>'
+              ].join("");
+            })
+            .join("");
+        }
+
+        function filterAdminCustomers() {
+          var searchTerm = "";
+
+          if (adminSearchInput) {
+            searchTerm = String(adminSearchInput.value || "").trim().toLowerCase();
+          }
+
+          if (!searchTerm) {
+            renderAdminCustomers(adminCustomers);
+            return;
+          }
+
+          var filtered = adminCustomers.filter(function (customer) {
+            var name = String(customer.name || "").toLowerCase();
+            var email = String(customer.email || "").toLowerCase();
+            return name.indexOf(searchTerm) !== -1 || email.indexOf(searchTerm) !== -1;
+          });
+
+          renderAdminCustomers(filtered);
+        }
+
+        function openAdminModal() {
+          if (!adminModal || !adminSession || !adminSession.token) {
+            return;
+          }
+
+          adminModal.hidden = false;
+          body.classList.add("checkout-open");
+
+          if (adminFeedback) {
+            adminFeedback.textContent = "Carregando clientes...";
+          }
+
+          if (adminSearchInput) {
+            adminSearchInput.value = "";
+          }
+
+          adminCustomers = customers.map(function (customer) {
+            return {
+              name: customer.name,
+              email: customer.email,
+              createdAt: customer.createdAt
+            };
+          });
+
+          renderAdminCustomers(adminCustomers);
+
+          if (adminFeedback) {
+            adminFeedback.textContent = "";
+          }
+        }
+
+        window.addEventListener("scroll", toggleLogoState, { passive: true });
+        toggleLogoState();
+
+        startCarousel();
+        renderCatalog();
+        renderCart();
+        updateAccountButtonLabel();
+
+        if (productCatalog) {
+          productCatalog.addEventListener("click", function (event) {
+            var button = event.target.closest("[data-add-to-cart]");
+
+            if (!button) {
+              return;
+            }
+
+            addToCart(button.getAttribute("data-add-to-cart"));
+          });
+        }
+
+        if (cartItems) {
+          cartItems.addEventListener("click", function (event) {
+            var button = event.target.closest("[data-qty-action]");
+            var item = event.target.closest("[data-product-id]");
+
+            if (!button || !item) {
+              return;
+            }
+
+            var productId = item.getAttribute("data-product-id");
+            var action = button.getAttribute("data-qty-action");
+
+            if (action === "increase") {
+              addToCart(productId);
+            }
+
+            if (action === "decrease") {
+              decreaseFromCart(productId);
+            }
+
+            if (action === "remove") {
+              delete cart[productId];
+              saveCart();
+              renderCart();
+            }
+          });
+        }
+
+        if (checkoutButton) {
+          checkoutButton.addEventListener("click", function () {
+            if (!getCartEntries().length) {
+              return;
+            }
+
+            openCheckoutModal();
+          });
+        }
+
+        modalCloseButtons.forEach(function (button) {
+          button.addEventListener("click", closeCheckoutModal);
+        });
+
+        accountCloseButtons.forEach(function (button) {
+          button.addEventListener("click", closeAccountModal);
+        });
+
+        profileCloseButtons.forEach(function (button) {
+          button.addEventListener("click", closeProfileModal);
+        });
+
+        adminCloseButtons.forEach(function (button) {
+          button.addEventListener("click", closeAdminModal);
+        });
+
+        if (openAccountButton) {
+          openAccountButton.addEventListener("click", function () {
+            if (profile && profile.name) {
+              openProfileModal();
+            } else {
+              openAccountModal();
+            }
+          });
+        }
+
+        if (accountLogoutButton) {
+          accountLogoutButton.addEventListener("click", logoutCurrentUser);
+        }
+
+        if (profileLogoutButton) {
+          profileLogoutButton.addEventListener("click", logoutCurrentUser);
+        }
+
+        if (openAdminButton) {
+          openAdminButton.addEventListener("click", openAdminModal);
+        }
+
+        if (adminSearchInput) {
+          adminSearchInput.addEventListener("input", filterAdminCustomers);
+        }
+
+        accountModeButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            setAccountMode(button.getAttribute("data-account-mode"));
+          });
+        });
+
+        window.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            if (checkoutModal && !checkoutModal.hidden) {
+              closeCheckoutModal();
+            }
+
+            if (accountModal && !accountModal.hidden) {
+              closeAccountModal();
+            }
+
+            if (profileModal && !profileModal.hidden) {
+              closeProfileModal();
+            }
+
+              if (adminModal && !adminModal.hidden) {
+                closeAdminModal();
+              }
+          }
+        });
+
+        if (customerNoNumberInput) {
+          customerNoNumberInput.addEventListener("change", syncHouseNumberState);
+          syncHouseNumberState();
+        }
+
+        if (customerHouseNumberInput) {
+          customerHouseNumberInput.addEventListener("input", function () {
+            customerHouseNumberInput.value = onlyDigits(customerHouseNumberInput.value);
+          });
+        }
+
+        if (customerCepInput) {
+          customerCepInput.addEventListener("input", function () {
+            customerCepInput.value = formatCep(customerCepInput.value);
+          });
+        }
+
+        if (checkoutForm) {
+          checkoutForm.addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            if (!checkoutForm.checkValidity()) {
+              checkoutForm.reportValidity();
+              return;
+            }
+
+            if (!isValidCpf(customerCpfInput.value)) {
+              customerCpfInput.setCustomValidity("Informe um CPF válido.");
+              customerCpfInput.reportValidity();
+              return;
+            }
+            customerCpfInput.setCustomValidity("");
+
+            var cepValidation = await validateCepExists(customerCepInput.value);
+            if (!cepValidation.valid) {
+              customerCepInput.setCustomValidity(cepValidation.message);
+              customerCepInput.reportValidity();
+              return;
+            }
+            customerCepInput.setCustomValidity("");
+            customerCepInput.value = cepValidation.cep;
+
+            var summary = buildOrderSummary({
+              name: customerNameInput.value.trim(),
+              phone: customerPhoneInput.value.trim(),
+              cpf: customerCpfInput.value.trim(),
+              cep: customerCepInput.value.trim(),
+              address: customerAddressInput.value.trim(),
+              houseNumber: customerNoNumberInput.checked ? "Sem número" : customerHouseNumberInput.value.trim(),
+              addressComplement: customerAddressComplementInput.value.trim(),
+              payment: customerPaymentInput.value
+            });
+
+            if (!summary) {
+              return;
+            }
+
+            if (window.navigator.clipboard && window.navigator.clipboard.writeText) {
+              window.navigator.clipboard.writeText(summary).catch(function () {});
+            }
+
+            var separator = whatsappLink.indexOf("?") === -1 ? "?" : "&";
+            var checkoutUrl = whatsappLink + separator + "text=" + encodeURIComponent(summary);
+            window.open(checkoutUrl, "_blank", "noopener,noreferrer");
+
+            if (profile && profile.email) {
+              var orderItemsText = getCartEntries()
+                .map(function (entry) {
+                  return entry.quantity + "x " + entry.product.name;
+                })
+                .join(", ");
+
+              saveOrders(
+                orders.concat([
+                  {
+                    userEmail: profile.email,
+                    createdAt: new Date().toISOString(),
+                    total: formatCurrency(getCartTotal()),
+                    items: orderItemsText || "Itens não informados"
+                  }
+                ])
+              );
+            }
+
+            closeCheckoutModal();
+          });
+        }
+
+        if (accountForm) {
+          accountForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (!accountForm.checkValidity()) {
+              accountForm.reportValidity();
+              return;
+            }
+
+            if (accountFeedback) {
+              accountFeedback.textContent = "";
+            }
+
+            try {
+              if (accountMode === "register") {
+                var newName = accountNameInput.value.trim();
+                var newEmail = accountEmailInput.value.trim();
+                var newPassword = accountPasswordInput.value;
+
+                if (!isValidEmail(newEmail)) {
+                  throw new Error("Informe um email válido.");
+                }
+
+                if (!isStrongPassword(newPassword)) {
+                  throw new Error("Senha fraca. Use no mínimo 8 caracteres com maiúscula, minúscula e número.");
+                }
+
+                var normalizedName = normalizeText(newName);
+                var normalizedEmail = normalizeText(newEmail);
+
+                var exists = customers.some(function (customer) {
+                  return (
+                    normalizeText(customer.name) === normalizedName ||
+                    normalizeText(customer.email) === normalizedEmail
+                  );
+                });
+
+                if (exists) {
+                  throw new Error("Nome ou email já cadastrado.");
+                }
+
+                var newCustomer = {
+                  id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
+                  name: newName,
+                  email: newEmail,
+                  password: newPassword,
+                  createdAt: new Date().toISOString()
+                };
+
+                saveCustomers(customers.concat([newCustomer]));
+
+                saveProfile({
+                  name: newCustomer.name,
+                  email: newCustomer.email
+                });
+              } else {
+                var adminLogin = tryAdminLogin(
+                  accountIdentifierInput.value.trim(),
+                  accountPasswordInput.value
+                );
+
+                if (adminLogin.attempted && !adminLogin.success) {
+                  if (accountFeedback) {
+                    accountFeedback.textContent = adminLogin.message;
+                  }
+                  return;
+                }
+
+                if (adminLogin.attempted && adminLogin.success && adminLogin.data && adminLogin.data.token) {
+                  saveAdminSession({
+                    active: true,
+                    token: adminLogin.data.token,
+                    name:
+                      adminLogin.data.admin && adminLogin.data.admin.name
+                        ? adminLogin.data.admin.name
+                        : "Admin"
+                  });
+                  updateAccountButtonLabel();
+                  closeAccountModal();
+                  openAdminModal();
+                  return;
+                }
+
+                var loginIdentifier = normalizeText(accountIdentifierInput.value);
+                var loginPassword = accountPasswordInput.value;
+
+                var matchedCustomer = customers.find(function (customer) {
+                  return (
+                    normalizeText(customer.name) === loginIdentifier ||
+                    normalizeText(customer.email) === loginIdentifier
+                  );
+                });
+
+                if (!matchedCustomer || matchedCustomer.password !== loginPassword) {
+                  throw new Error("Nome/email ou senha inválidos.");
+                }
+
+                saveProfile({
+                  name: matchedCustomer.name,
+                  email: matchedCustomer.email
+                });
+              }
+            } catch (error) {
+              if (accountFeedback) {
+                accountFeedback.textContent = error.message;
+              }
+              return;
+            }
+
+            updateAccountButtonLabel();
+            prefillCheckoutFromProfile();
+            closeAccountModal();
+          });
+        }
+
+        updateAccountButtonLabel();
+      })();
+    </script>
+    <script type="text/javascript">
+      window.addEventListener("load", function () {
+        (function (d, script) {
+          script = d.createElement("script");
+          script.type = "text/javascript";
+          script.async = true;
+          script.src = "https://w.app/widget-v1/1UhTNa.js";
+          d.getElementsByTagName("head")[0].appendChild(script);
+        })(document);
+      });
+    </script>
+  </body>
+</html>
